@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SignUp</title>
+</head>
+<body>
+<h2>SignUp</h2>
+    <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">SignUp</button>
+    </form>
+<h3>Already Have an Account? <a href="{% url 'login' %}">Login</a></h3>
+</body>
+</html>
